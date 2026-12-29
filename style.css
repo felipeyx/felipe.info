@@ -295,3 +295,13 @@ progress::-webkit-progress-value { background:var(--accent) }
   a:hover .ne { transform:translate(2px,-2px) }
   .section-head .filters button { transition:border-color .3s }
 }
+.period { display:block; margin-top:7px; color:var(--muted) }
+.english .uses { gap:30px 7% }
+@media(min-width:901px) and (max-width:1120px) {
+  nav { gap:17px }
+  nav a { font-size:14px }
+  .bar .theme { margin-left:14px }
+}
+@media(max-width:900px) {
+  .bar:has(.menu[hidden]) nav { flex-wrap:wrap }
+}

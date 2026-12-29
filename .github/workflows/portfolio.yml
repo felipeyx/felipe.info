@@ -65,11 +65,15 @@ jobs:
                 await page.press('#cmd','Enter')
                 assert(page.url().endsWith('#tecnologias'))
                 await page.emulateMedia({reducedMotion:'no-preference'})
-                await page.click('.project:first-child')
+                for(const slug of ['suporte','inventario','java','monitoramento']) {
+                await page.click('.project[href="projetos/'+slug+'/"]')
                 await page.waitForSelector('.story')
                 assert(await checkWidth())
                 await page.click('.story > a')
                 await page.waitForSelector('.hero')
+                }
+                await page.goto('http://127.0.0.1:8000/en/')
+                assert(await checkWidth())
                 await page.emulateMedia({reducedMotion:'reduce'})
                 console.log(width + 'px OK')
               }
