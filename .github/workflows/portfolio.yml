@@ -1,0 +1,64 @@
+name: Portfólio e bio
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  navegador:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: npm install --no-save --ignore-scripts playwright-core@1.56.1
+      - name: Testar páginas no Chrome
+        run: |
+          python3 -m http.server 8000 --bind 127.0.0.1 &
+          node <<'JS'
+          const { chromium } = require('playwright-core')
+          const assert = require('node:assert/strict')
+          async function test() {
+            const browser = await chromium.launch({channel:'chrome'})
+            try {
+              const page = await browser.newPage({reducedMotion: 'reduce'})
+              const errors = []
+              page.on('pageerror', e => errors.push(e.message))
+              page.on('response', r => { if (r.status() >= 400) errors.push(r.url()) })
+              for (const [width,height] of [[320,640],[390,844],[768,1024],[1024,768],[1440,900]]) {
+                await page.setViewportSize({width,height})
+                await page.goto('http://127.0.0.1:8000/')
+                await page.evaluate(() => document.fonts.ready)
+                const checkWidth = () => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)
+                assert(await checkWidth(), 'Largura do portfólio em ' + width)
+                assert(await page.evaluate(() => [...document.images].every(i => i.naturalWidth)))
+                assert(await page.evaluate(() => document.querySelector('h1').offsetHeight < parseFloat(getComputedStyle(document.querySelector('h1')).fontSize)*1.5), 'Nome em duas linhas')
+                await page.screenshot({path:'portfolio-' + width + '.jpg',fullPage:true})
+                await page.click('.actions a')
+                for (const [kind,count] of [['infra',2],['dev',2],['todos',4]]) {
+                  await page.click('[data-filter=' + kind + ']')
+                  assert.equal(await page.locator('.project:visible').count(),count)
+                }
+                await page.click('details:nth-of-type(2) summary')
+                assert(await page.isVisible('details:nth-of-type(2) p'))
+                if (width <= 900) await page.click('button.menu')
+                await page.click('nav a[href="bio/"]')
+                await page.waitForURL('**/bio/')
+                await page.evaluate(() => document.fonts.ready)
+                assert(await checkWidth(), 'Largura da bio em ' + width)
+                assert.equal(await page.locator('a[href^="https://go.hotmart.com/"]').count(),4)
+                await page.screenshot({path:'bio-' + width + '.jpg',fullPage:true})
+                await page.click('.tools a')
+                await page.waitForSelector('.hero')
+                console.log(width + 'px OK')
+              }
+              assert.deepEqual(errors,[])
+            } finally { await browser.close() }
+          }
+          test().catch(error => { console.error(error); process.exitCode = 1 })
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: telas
+          path: '*.jpg'
+          retention-days: 5
