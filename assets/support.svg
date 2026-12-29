@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400">
+  <defs>
+    <radialGradient id="bg" cx=".28" cy=".21" r=".96">
+      <stop stop-color="#134842"/><stop offset="1" stop-color="#091d20"/>
+    </radialGradient>
+    <pattern id="mesh" patternUnits="userSpaceOnUse" width="40" height="40">
+      <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".09"/>
+    </pattern>
+  </defs>
+  <rect width="860" height="400" fill="url(#bg)"/>
+  <rect width="860" height="400" fill="url(#mesh)"/>
+<g transform="translate(160 63)">
+ <rect width="540" height="274" rx="12" stroke="#438c7b" fill="#061312"/>
+ <circle cx="26" cy="22" r="4" fill="#ff754e"/><circle cx="42" cy="22" r="4" fill="#e6bf48"/><circle cx="58" cy="22" r="4" fill="#26ba72"/>
+ <g fill="#76e5b0" font-family="monospace" font-size="19">
+ <text x="37" y="87" font-size="29" font-weight="bold">&gt; STYLE TECH SUPPORT</text>
+ <text x="37" y="134">[01]  Rede e internet</text>
+ <text x="37" y="169">[02]  Impressão</text>
+ <text x="37" y="204">[03]  Sistema e diagnóstico</text>
+ <text x="37" y="241" fill="#efffff">C:\&gt; _</text></g>
+</g>
+</svg>

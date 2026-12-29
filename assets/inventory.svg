@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400">
+  <defs>
+    <radialGradient id="bg" cx=".28" cy=".21" r=".96">
+      <stop stop-color="#24478c"/><stop offset="1" stop-color="#0c142a"/>
+    </radialGradient>
+    <pattern id="mesh" patternUnits="userSpaceOnUse" width="40" height="40">
+      <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".09"/>
+    </pattern>
+  </defs>
+  <rect width="860" height="400" fill="url(#bg)"/>
+  <g transform="translate(167 48) rotate(-3 260 155)">
+ <rect width="526" height="306" rx="14" fill="#eaf1ff"/>
+ <path d="M14 0h94v306H14Q0 306 0 292V14Q0 0 14 0" fill="#142345"/>
+ <g stroke="#a4c3ff" stroke-width="7" stroke-linecap="round">
+  <path d="M24 41h47M24 110h55m-55 28h37m-37 28h49m-49 28h28"/>
+ </g>
+ <text x="140" y="53" font-size="22" font-family="sans-serif" font-weight="bold" fill="#142345">Styzen Inventory</text>
+ <g fill="#fff"><rect x="140" y="78" width="100" height="60" rx="7"/><rect x="260" y="78" width="100" height="60" rx="7"/><rect x="380" y="78" width="100" height="60" rx="7"/><rect x="140" y="156" width="340" height="120" rx="7"/></g>
+ <path stroke="#5287ed" d="M160 98h32m88 0h32m88 0h32M160 117h58m62 0h43m77 0h48" stroke-width="7"/>
+ <path stroke="#b2c5ea" stroke-width="7" d="M161 182h80m25 0h115m-220 32h80m25 0h115m-220 32h80m25 0h115"/>
+ <path stroke="#46b99a" stroke-width="12" d="M408 182h45m-45 32h45m-45 32h45"/>
+</g>
+</svg>
