@@ -19,3 +19,9 @@ Para publicar, sirva a raiz da branch `main` em uma hospedagem estática com HTT
 ## Créditos
 
 Fontes [Caveat](https://github.com/googlefonts/caveat) (licença em `assets/Caveat-OFL.txt`) e [Inter](https://rsms.me/inter/) em subconjunto latino, sob a licença SIL OFL em `assets/OFL.txt`. Ícones de tecnologias e redes sociais do [Devicon](https://devicon.dev/), licença MIT em `assets/devicon-license.txt`. As marcas pertencem aos respectivos proprietários.
+
+## Portfólio interativo
+
+O atalho Ctrl+K ou o botão Abrir terminal permite navegar pelas seções. Os comandos aceitam palavras sem acentos. As animações respeitam a configuração de movimento reduzido do aparelho.
+
+Cada projeto em projetos/ tem uma página estática e consulta a API pública do GitHub apenas para a data da última atualização. O conteúdo pode ser lido mesmo se essa consulta falhar. Ao trocar o domínio, ajuste os endereços canônicos, metadados, robots.txt e sitemap.xml.

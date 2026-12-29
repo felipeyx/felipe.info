@@ -15,7 +15,7 @@
     try { if (localStorage.getItem("tema") === "escuro") document.documentElement.dataset.dark = "" } catch {}
   </script>
   <script defer src="../app.js"></script>
-</head>
+<link rel="canonical" href="https://felipe.info/bio/"><meta property="og:url" content="https://felipe.info/bio/"><meta property="og:type" content="website"><meta property="og:image" content="https://felipe.info/assets/compartilhar.png"><meta name="twitter:card" content="summary_large_image"></head>
 <body class="bio">
   <main class="links">
     <div class="tools">
@@ -31,10 +31,11 @@
       <a href="https://www.instagram.com/felipex.dev/">@felipex.dev</a>
     </div>
     <h2>Cursos que recomendo</h2>
-    <article class="course">
+    <div class="filters" hidden><button data-topic="todos" aria-pressed="true">Todos</button><button data-topic="suporte">Suporte</button><button data-topic="dev">Dev</button><button data-topic="dados">Dados</button></div>
+    <article class="course" data-topic="suporte">
       <svg class="pixel" aria-hidden="true"><use href="../assets/projetos.svg#lab"/></svg>
       <div>
-        <h3>Formação Windows Server</h3>
+        <small class="pick">Minha escolha para suporte</small><h3>Formação Windows Server</h3>
         <p>Pra quem quer trabalhar com suporte e aprender a configurar usuários, permissões, DNS e DHCP.</p>
         <div class="buy">
           <a class="offer" href="https://go.hotmart.com/A107218723A?dp=1" target="_blank" rel="sponsored noopener" aria-label="Ver oferta de Formação Windows Server">Ver oferta <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
@@ -42,7 +43,7 @@
         </div>
       </div>
     </article>
-    <article class="course">
+    <article class="course" data-topic="dev">
       <svg class="pixel" aria-hidden="true"><use href="../assets/projetos.svg#inventory"/></svg>
       <div>
         <h3>Pacote Full-Stack</h3>
@@ -53,7 +54,7 @@
         </div>
       </div>
     </article>
-    <article class="course">
+    <article class="course" data-topic="dados">
       <svg class="pixel" aria-hidden="true"><use href="../assets/projetos.svg#support"/></svg>
       <div>
         <h3>Engenharia de Dados</h3>
@@ -64,7 +65,7 @@
         </div>
       </div>
     </article>
-    <article class="course">
+    <article class="course" data-topic="dev">
       <svg class="pixel" aria-hidden="true"><use href="../assets/projetos.svg#java"/></svg>
       <div>
         <h3>Java Web Full-Stack</h3>

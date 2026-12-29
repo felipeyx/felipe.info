@@ -104,3 +104,92 @@ computer.addEventListener('click', () => {
   index = (index + 1) % screens.length
   monitor.src = source + screens[index]
 })
+
+const motion = matchMedia('(prefers-reduced-motion: reduce)')
+function pop(items) {
+  if (motion.matches) return
+  items.forEach((item, i) => item.animate([
+    {opacity: .3, transform:'translateY(10px)'}, {opacity: 1,transform:'none'}
+  ], {duration:340,delay:i*45,fill:'backwards'}))
+}
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    const visible = entries.filter(e=>e.isIntersecting).map(e=>e.target)
+    visible.forEach(el=>observer.unobserve(el))
+    pop(visible)
+  })
+  document.querySelectorAll('.project,.course,.stack li,.bio-link,details').forEach(el=>observer.observe(el))
+}
+document.querySelectorAll('details').forEach(el=>el.addEventListener('toggle',()=>{
+  if(el.open) pop([el.querySelector('p')])
+}))
+const topics = document.querySelector('.bio .filters')
+if (topics) {
+  topics.hidden=false
+  topics.onclick=e=>{
+    const button=e.target.closest('button')
+    if (!button) return
+    for(const b of topics.children) b.setAttribute('aria-pressed',String(b===button))
+    document.querySelectorAll('.course').forEach(el=>{
+      el.hidden=button.dataset.topic!=='todos' && button.dataset.topic!==el.dataset.topic
+    })
+    pop(document.querySelectorAll('.course:not([hidden])'))
+  }
+}
+if (menu) {
+  const bar=document.querySelector('.progress')
+  const up=document.querySelector('.top')
+  function track(){
+    bar.style.transform='scaleX('+Math.min(1,Math.max(0,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)))+')'
+    up.hidden=scrollY<innerHeight
+  }
+  addEventListener('scroll',track,{passive:true})
+  addEventListener('resize',track)
+  track()
+  const today=new Date()
+  const months=(today.getFullYear()-2025)*12+today.getMonth()-4-(today.getDate()<13?1:0)
+  const years=Math.floor(months/12)
+  const rest=months%12
+  const span=document.createElement('small')
+  span.textContent=[years?years+(years===1?' ano':' anos'):'',rest?rest+(rest===1?' mês':' meses'):''].filter(Boolean).join(' e ')
+  if(months>0) document.querySelector('.current summary span').append(span)
+  document.querySelectorAll('progress').forEach(el=>{
+    const finish=Number(el.dataset.end)
+    el.value=(today.getFullYear()-2024)+today.getMonth()/12
+    el.hidden=false
+    el.title='Período previsto de 2024 a '+finish
+  })
+  const launch=document.querySelector('.launch')
+  const dialog=document.querySelector('dialog')
+  const cmd=document.querySelector('#cmd')
+  const output=dialog.querySelector('output')
+  const commands={projetos:'#projetos',experiência:'#experiencia',tecnologias:'#tecnologias',sobre:'#sobre',contato:'#contato',cursos:'bio/',currículo:'assets/Felipe-Campos.pdf'}
+  const normalize=s=>s.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+  function run(value){
+    const key=Object.keys(commands).find(k=>normalize(k)===normalize(value))
+    if(!key){output.textContent='Escolha um dos comandos acima.'; cmd.select();return}
+    dialog.close()
+    location.href=commands[key]
+    if(commands[key].startsWith('#')){
+      const section=document.querySelector(commands[key])
+      section.tabIndex=-1
+      section.focus({preventScroll:true})
+    }
+  }
+  Object.keys(commands).forEach(key=>{
+    const b=document.createElement('button')
+    b.textContent=key
+    b.onclick=()=>run(key)
+    dialog.querySelector('.commands').append(b)
+  })
+  document.querySelector('#shell').onsubmit=e=>{e.preventDefault();run(cmd.value)}
+  launch.hidden=false
+  launch.onclick=()=>{cmd.value='';output.textContent='';dialog.showModal();cmd.focus()}
+  document.addEventListener('keydown',e=>{
+    if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){
+      e.preventDefault()
+      if(dialog.open) dialog.close()
+      else launch.click()
+    }
+  })
+}

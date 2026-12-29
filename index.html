@@ -15,7 +15,7 @@
     try { if (localStorage.getItem("tema") === "escuro") document.documentElement.dataset.dark = "" } catch {}
   </script>
   <script defer src="app.js"></script>
-</head>
+<link rel="canonical" href="https://felipe.info/"><meta property="og:url" content="https://felipe.info/"><meta property="og:type" content="website"><meta property="og:image" content="https://felipe.info/assets/compartilhar.png"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Felipe Campos","url":"https://felipe.info/","jobTitle":"Técnico de suporte N2","worksFor":{"@type":"Organization","name":"Hepta Tecnologia e Informática"},"sameAs":["https://github.com/felipeyx","https://www.linkedin.com/in/felipepetronio/","https://www.instagram.com/felipex.dev/"]}</script></head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
 <header>
@@ -25,12 +25,13 @@
     <nav id="nav" aria-label="Principal">
       <a href="#projetos">Projetos</a>
       <a href="#experiencia">Experiência</a>
+      <a href="#tecnologias">Tecnologias</a>
       <a href="#sobre">Sobre mim</a>
       <a href="bio/">Cursos e links <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></a>
     </nav>
     <button class="theme" title="Mudar tema" aria-label="Modo escuro" aria-pressed="false" hidden><svg class="icon moon" aria-hidden="true"><use href="assets/icons.svg#moon"/></svg><svg class="icon sun" aria-hidden="true"><use href="assets/icons.svg#sun"/></svg></button>
   </div>
-</header>
+<div class="progress"></div></header>
 <main id="conteudo" class="wrap">
   <section id="inicio" class="hero" aria-labelledby="nome">
     <div class="intro">
@@ -46,6 +47,7 @@
           <a href="mailto:felipe.campos@styzen.com.br" aria-label="E-mail" title="E-mail"><svg class="icon mail" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg></a>
         </div>
       </div>
+      <button class="launch" hidden>Abrir terminal <kbd>Ctrl K</kbd></button>
     </div>
     <button class="computer" type="button" aria-label="Trocar desenho na tela do computador" title="Clique na tela" disabled>
         <img width="492" height="408" src="assets/mesa.svg" fetchpriority="high" alt="Computador retrô com um gato laranja dormindo em cima do monitor">
@@ -61,7 +63,7 @@
       </div>
     </div>
     <div class="projects">
-      <a class="project" data-kind="infra" href="https://github.com/felipeyx/style-tech-support" target="_blank" rel="noopener">
+      <a class="project" data-kind="infra" href="projetos/suporte/">
         <svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#support"/></svg>
         <div>
           <h3>Style Tech Support <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
@@ -69,7 +71,7 @@
           <small>Batch · Windows</small>
         </div>
       </a>
-      <a class="project" data-kind="infra" href="https://github.com/felipeyx/style-lab-monitoring" target="_blank" rel="noopener">
+      <a class="project" data-kind="infra" href="projetos/monitoramento/">
         <svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#lab"/></svg>
         <div>
           <h3>Style Lab Monitoring <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
@@ -77,7 +79,7 @@
           <small>Docker · Prometheus · Grafana</small>
         </div>
       </a>
-      <a class="project" data-kind="dev" href="https://github.com/felipeyx/styzen_inventory" target="_blank" rel="noopener">
+      <a class="project" data-kind="dev" href="projetos/inventario/">
         <svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#inventory"/></svg>
         <div>
           <h3>Styzen Inventory <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
@@ -85,7 +87,7 @@
           <small>HTML · CSS · JavaScript</small>
         </div>
       </a>
-      <a class="project" data-kind="dev" href="https://github.com/felipeyx/ProjetoWebRefatorado" target="_blank" rel="noopener">
+      <a class="project" data-kind="dev" href="projetos/java/">
         <svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#java"/></svg>
         <div>
           <h3>Cadastro em Java <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
@@ -100,7 +102,7 @@
     <div class="section-head"><h2>Experiência</h2>
       <a class="textlink" href="https://www.linkedin.com/in/felipepetronio/">Meu LinkedIn <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></a>
     </div>
-    <details open>
+    <details open class="current">
       <summary><span>Mai 2025 - hoje</span><strong>Técnico de suporte N2<small>Hepta Tecnologia e Informática</small></strong><svg class="icon plus" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
       <p>Atendo as equipes do Ministério da Agricultura e Pecuária (MAPA) em Mato Grosso, presencialmente e a distância. Configuro switches e pontos de rede, resolvo falhas de acesso ao Microsoft 365 e ajusto permissões no Active Directory. Também escrevo guias para a equipe de suporte.</p>
     </details>
@@ -113,22 +115,29 @@
       <p>Organizava documentos e atualizava os registros que a equipe usava para acompanhar as atividades internas.</p>
     </details>
   </section>
+  <section id="tecnologias" class="section">
+    <h2>Ferramentas que uso</h2>
+    <div class="uses"><p><strong>No suporte</strong>Configuro acessos no Active Directory e no Microsoft 365. Para investigar falhas de rede, uso o PowerShell e verifico IP, DNS e DHCP.</p>
+    <p><strong>No meu laboratório</strong>Uso Docker na Oracle Cloud. O Prometheus coleta as métricas e o Grafana me ajuda a comparar o consumo dos contêineres.</p></div>
+    <ul class="stack"><li><img loading="lazy" src="assets/linux.svg" width="32" height="32" alt="">Linux</li><li><img loading="lazy" src="assets/docker.svg" width="32" height="32" alt="">Docker</li><li><img loading="lazy" src="assets/grafana.svg" width="32" height="32" alt="">Grafana</li><li><img loading="lazy" src="assets/azure.svg" width="32" height="32" alt="">Azure</li><li><img loading="lazy" src="assets/python.svg" width="32" height="32" alt="">Python</li><li><img loading="lazy" src="assets/git.svg" width="32" height="32" alt="">Git</li></ul>
+  </section>
   <section id="sobre" class="section about">
     <div>
       <h2>Sobre mim</h2>
       <p>“O computador está conectado, mas não abre nenhum site.” Quando recebo um chamado assim, começo verificando se o problema está na máquina, na rede ou no DNS.</p>
       <p>De tanto repetir esses testes, criei o <a href="https://github.com/felipeyx/style-tech-support">Style Tech Support</a>. Em vez de procurar um comando de cada vez, abro o menu e escolho o teste que preciso fazer.</p>
       <p>Também fundei a <a href="https://www.styzen.com.br/">Styzen Tecnologia</a>, onde desenvolvo sites e sistemas. No <a href="https://www.instagram.com/felipex.dev/">@felipex.dev</a>, compartilho o que estou estudando.</p>
+      <p class="hand signature">Felipe Campos</p>
     </div>
     <div class="studies">
       <h3>Formação</h3>
-      <p><strong>Redes de Computadores</strong>UNIASSELVI · 2024 - 2027</p>
-      <p><strong>Técnico em Desenvolvimento de Sistemas</strong>Senac · 2024 - 2026</p>
+      <p><strong>Redes de Computadores</strong>UNIASSELVI · 2024 - 2027<progress value="0" max="4" data-end="2027" aria-label="Tempo decorrido no período previsto" hidden></progress></p>
+      <p><strong>Técnico em Desenvolvimento de Sistemas</strong>Senac · 2024 - 2026<progress value="0" max="3" data-end="2026" aria-label="Tempo decorrido no período previsto" hidden></progress></p>
       <a class="textlink" href="assets/Felipe-Campos.pdf" download>Currículo em PDF <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"/></svg></a>
     </div>
   </section>
 </main>
-<footer class="wrap">
+<footer class="wrap" id="contato">
   <div>
     <p class="hand">Fale comigo</p>
     <div class="email">
@@ -144,5 +153,11 @@
         </div>
 </footer>
 <div role="status" class="toast"></div>
-</body>
+<dialog aria-label="Terminal do Felipe">
+<form method="dialog"><strong>felipe@cuiaba</strong><button aria-label="Fechar">✕</button></form>
+<p>Para onde você quer ir?</p>
+<div class="commands"></div>
+<form id="shell"><label for="cmd">$</label><input autocomplete="off" id="cmd" spellcheck="false" placeholder="Digite um comando"></form>
+<output aria-live="polite"></output></dialog>
+<a class="top" href="#inicio" aria-label="Voltar ao topo" hidden>↑</a></body>
 </html>
