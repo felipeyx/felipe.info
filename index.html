@@ -3,139 +3,144 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Felipe Campos | Suporte de TI, Infraestrutura e Cloud</title>
-  <meta name="description" content="Conheça minha trajetória em suporte N2, infraestrutura, cloud e desenvolvimento web. Veja projetos, baixe meu currículo e entre em contato.">
-  <meta name="theme-color" content="#060607">
-  <meta property="og:title" content="Felipe Campos | Suporte de TI, Infraestrutura e Cloud">
-  <meta property="og:description" content="Conheça minha trajetória em suporte N2, infraestrutura, cloud e desenvolvimento web. Veja projetos, baixe meu currículo e entre em contato.">
-  <meta property="og:image" content="https://felipe.info/assets/orbita.webp">
+  <title>Felipe Campos — Suporte de TI e infraestrutura</title>
+  <meta name="description" content="Sou técnico de suporte N2 em Cuiabá. Aqui estão alguns dos meus projetos de redes, automação e desenvolvimento web, meu currículo e meus contatos.">
+  <meta property="og:title" content="Felipe Campos — Suporte de TI e infraestrutura">
+  <meta property="og:description" content="Sou técnico de suporte N2 em Cuiabá. Aqui estão alguns dos meus projetos de redes, automação e desenvolvimento web, meu currículo e meus contatos.">
   <meta property="og:locale" content="pt_BR">
   <link rel="icon" href="assets/fc.svg">
   <link rel="preload" as="font" href="assets/inter.woff2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <noscript><style>@media(max-width:900px){header{position:static}.bar{flex-wrap:wrap;height:auto;padding:14px 0 6px}.menu{display:none}nav{display:flex;width:100%;order:1;gap:12px;justify-content:space-between}nav a{font-size:12px}}</style></noscript>
+  <script>
+    try { if (localStorage.getItem("tema") === "escuro") document.documentElement.dataset.dark = "" } catch {}
+  </script>
   <script defer src="app.js"></script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
 <header>
   <div class="wrap bar">
-    <a class="logo" href="#inicio" aria-label="Felipe.info, início"><img src="assets/fc.svg" width="47" height="32" alt="">felipe<span>.</span>info</a>
-    <nav id="nav" aria-label="Menu principal">
-      <a href="#inicio" aria-current="location">Início</a>
-      <a href="#sobre">Sobre</a>
-      <a href="#experiencia">Experiência</a>
+    <a class="brand" href="#inicio" aria-label="Felipe.info, página inicial"><img alt="" width="32" height="32" src="assets/fc.svg">felipe.info</a>
+    <button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu" hidden><svg class="icon bars" aria-hidden="true"><use href="assets/icons.svg#menu"/></svg><svg class="icon close" aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button>
+    <nav id="nav" aria-label="Principal">
       <a href="#projetos">Projetos</a>
-      <a href="bio/">Cursos <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#sobre">Sobre mim</a>
+      <a href="bio/">Cursos e links <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></a>
     </nav>
-    <a class="button contact" href="#contato">Fale comigo <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></a>
-    <button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg class="icon bars" aria-hidden="true"><use href="assets/icons.svg#menu"/></svg><svg class="icon close" aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button>
+    <button class="theme" title="Mudar tema" aria-label="Modo escuro" aria-pressed="false" hidden><svg class="icon moon" aria-hidden="true"><use href="assets/icons.svg#moon"/></svg><svg class="icon sun" aria-hidden="true"><use href="assets/icons.svg#sun"/></svg></button>
   </div>
 </header>
-<main id="conteudo">
-  <section class="hero" id="inicio" aria-labelledby="nome">
-    <div class="scene"><img fetchpriority="high" src="assets/orbita.webp" alt=""></div>
-    <div class="wrap intro">
-      <div class="status"><span></span>Disponível para oportunidades</div>
-      <h1 id="nome">Felipe Campos<span>.</span></h1>
-      <h2>Suporte de TI, Infraestrutura &amp; Cloud<span class="cursor" aria-hidden="true">_</span></h2>
-      <p>Resolvo incidentes, automatizo tarefas e desenvolvo soluções web. Aqui você encontra meus projetos e o que aprendo na prática.</p>
+<main id="conteudo" class="wrap">
+  <section id="inicio" class="hero" aria-labelledby="nome">
+    <div class="intro">
+      <p class="hand">Oi, eu sou o</p>
+      <h1 id="nome">Felipe <span>Campos<svg viewBox="0 0 320 23" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16Q148 -3 315 11Q206 8 120 18"/></svg></span></h1>
+      <p class="lead">Sou de Cuiabá e trabalho com <strong>suporte N2</strong>. Também crio sites pela <a href="https://www.styzen.com.br/">Styzen</a> e estudo Redes de Computadores.</p>
       <div class="actions">
-        <a class="button primary" href="#projetos">Ver projetos <svg class="icon down" aria-hidden="true"><use href="assets/icons.svg#down"/></svg></a>
-        <a class="button" href="assets/Felipe-Campos.pdf" download>Baixar currículo <svg class="icon download" aria-hidden="true"><use href="assets/icons.svg#download"/></svg></a>
+        <a class="download" href="assets/Felipe-Campos.pdf" download><svg class="icon download" aria-hidden="true"><use href="assets/icons.svg#download"/></svg> Baixar currículo</a>
+        <div class="socials">
+          <a href="https://github.com/felipeyx" aria-label="GitHub" title="GitHub"><img width="22" height="22" alt="" src="assets/github.svg"></a>
+          <a href="https://www.linkedin.com/in/felipepetronio/" aria-label="LinkedIn" title="LinkedIn"><img width="22" height="22" alt="" src="assets/linkedin.svg"></a>
+          <a href="https://www.instagram.com/felipex.dev/" aria-label="Instagram" title="Instagram"><svg class="icon instagram" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
+          <a href="mailto:felipe.campos@styzen.com.br" aria-label="E-mail" title="E-mail"><svg class="icon mail" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg></a>
+        </div>
       </div>
-      <div class="meta"><div class="socials">
-        <a href="https://github.com/felipeyx" aria-label="GitHub"><img src="assets/github.svg" alt=""></a>
-        <a href="https://www.linkedin.com/in/felipepetronio/" aria-label="LinkedIn"><img src="assets/linkedin.svg" alt=""></a>
-        <a href="https://www.instagram.com/felipex.dev/" aria-label="Instagram"><svg class="icon instagram" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
-        <a href="mailto:felipe.campos@styzen.com.br" aria-label="E-mail"><svg class="icon mail" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg></a>
-      </div><span class="city"><svg class="icon pin" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg> Cuiabá, MT · Brasil</span></div>
     </div>
+    <button class="computer" type="button" aria-label="Trocar desenho na tela do computador" title="Clique na tela" disabled>
+        <img width="492" height="408" src="assets/mesa.svg" fetchpriority="high" alt="Computador retrô com um gato laranja dormindo em cima do monitor">
+      </button>
   </section>
-  <div class="tech"><ul class="wrap" aria-label="Tecnologias"><li><img src="assets/linux.svg" alt="">Linux</li><li><img src="assets/docker.svg" alt="">Docker</li><li><img src="assets/azure.svg" alt="">Azure</li><li><img src="assets/python.svg" alt="">Python</li><li><img src="assets/kubernetes.svg" alt="">Kubernetes</li><li><img src="assets/grafana.svg" alt="">Grafana</li><li><img src="assets/git.svg" alt="">Git</li></ul></div>
-  <section class="wrap block split" id="sobre">
-    <div>
-      <div class="eyebrow">Sobre mim</div>
-      <h2>Da rede<br> ao código<span>.</span></h2>
-    </div>
-    <div class="story">
-      <p>Sou Felipe Campos, profissional de TI em Cuiabá. Minha primeira experiência foi na área administrativa. Quando passei para o suporte, descobri que gostava de investigar por que uma falha acontecia e como evitar que ela voltasse.</p>
-      <p>Hoje atuo no suporte N2 em um ambiente corporativo do setor público. Fora do trabalho, testo ferramentas de monitoramento em nuvem e crio sites e sistemas pela <a href="https://www.styzen.com.br/">Styzen Tecnologia <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></a>, empresa que fundei.</p>
-      <h3><svg class="icon hat" aria-hidden="true"><use href="assets/icons.svg#hat"/></svg> Formação</h3>
-      <div class="education"><strong>Redes de Computadores</strong> UNIASSELVI · 2024 – 2027</div>
-      <div class="education"><strong>Técnico em Desenvolvimento de Sistemas</strong> Senac · 2024 – 2026</div>
-    </div>
-  </section>
-  <section class="wrap block" id="experiencia">
-    <div class="eyebrow">Trajetória</div>
-    <h2>Experiência<span>.</span></h2>
-    <div class="jobs">
-      <details open>
-        <summary><span class="date">Mai 2025 — Atual</span><span class="position">Técnico de Suporte N2<small>Suporte corporativo · Setor público</small></span><svg class="icon plus" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
-        <p>Atendo usuários presencialmente e a distância. Investigo falhas de rede, configuro estações e gerencio acessos no Active Directory e no Microsoft 365. Também escrevo procedimentos para a equipe de suporte.</p>
-      </details>
-      <details >
-        <summary><span class="date">Mai 2024 — Abr 2025</span><span class="position">Assistente de TI<small>Tecnologia da informação · Setor privado</small></span><svg class="icon plus" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
-        <p>Configurei equipamentos, gerenciei usuários e dispositivos no Microsoft 365 e no Intune e mantive o inventário de ativos atualizado no GLPI.</p>
-      </details>
-      <details >
-        <summary><span class="date">Mai 2023 — Abr 2024</span><span class="position">Auxiliar administrativo<small>Administração · Setor privado</small></span><svg class="icon plus" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
-        <p>Organizei documentos e registros de controle e apoiei as equipes nas rotinas administrativas e operacionais.</p>
-      </details>
-    </div>
-  </section>
-  <section class="wrap block" id="projetos">
-    <div class="eyebrow">Portfólio</div>
+  <section id="projetos" class="section">
     <div class="section-head">
-      <h2>Projetos<span>.</span></h2>
+      <h2>Meus projetos</h2>
       <div class="filters" role="group" aria-label="Filtrar projetos" hidden>
         <button data-filter="todos" aria-pressed="true">Todos</button>
         <button data-filter="infra" aria-pressed="false">Infraestrutura</button>
         <button data-filter="dev" aria-pressed="false">Desenvolvimento</button>
       </div>
     </div>
-    <div class="grid">
+    <div class="projects">
+      <a class="project" data-kind="infra" href="https://github.com/felipeyx/style-tech-support" target="_blank" rel="noopener">
+        <svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#support"/></svg>
+        <div>
+          <h3>Style Tech Support <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
+          <p>Juntei os comandos que uso no suporte em um menu do Windows. Dá pra testar a rede e reiniciar a fila de impressão por ali.</p>
+          <small>Batch · Windows</small>
+        </div>
+      </a>
       <a class="project" data-kind="infra" href="https://github.com/felipeyx/style-lab-monitoring" target="_blank" rel="noopener">
-        <div class="art lab" aria-hidden="true"><div></div></div>
-        <div class="project-copy"><h3>Style Lab Monitoring<svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
-          <p>Laboratório na Oracle Cloud para acompanhar CPU, memória e rede de uma máquina virtual e seus contêineres.</p><small>Docker · Prometheus · Grafana</small>
+        <svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#lab"/></svg>
+        <div>
+          <h3>Style Lab Monitoring <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
+          <p>Montei um laboratório na Oracle Cloud. No Grafana, acompanho quanto de CPU, memória e rede cada contêiner usa.</p>
+          <small>Docker · Prometheus · Grafana</small>
         </div>
       </a>
       <a class="project" data-kind="dev" href="https://github.com/felipeyx/styzen_inventory" target="_blank" rel="noopener">
-        <div class="art inventory" aria-hidden="true"><div></div></div>
-        <div class="project-copy"><h3>Styzen Inventory<svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
-          <p>Protótipo de inventário corporativo com cadastro de equipamentos, validação de dados e busca de ativos.</p><small>HTML · CSS · JavaScript</small>
-        </div>
-      </a>
-      <a class="project" data-kind="infra" href="https://github.com/felipeyx/style-tech-support" target="_blank" rel="noopener">
-        <div class="art support" aria-hidden="true"><div></div></div>
-        <div class="project-copy"><h3>Style Tech Support<svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
-          <p>Menu de suporte para Windows que reúne diagnósticos de rede, impressão e sistema em um só lugar.</p><small>Windows · Batch</small>
+        <svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#inventory"/></svg>
+        <div>
+          <h3>Styzen Inventory <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
+          <p>Fiz um protótipo pra cadastrar computadores, monitores e periféricos e encontrar cada item no inventário.</p>
+          <small>HTML · CSS · JavaScript</small>
         </div>
       </a>
       <a class="project" data-kind="dev" href="https://github.com/felipeyx/ProjetoWebRefatorado" target="_blank" rel="noopener">
-        <div class="art java" aria-hidden="true"><div></div></div>
-        <div class="project-copy"><h3>Gestão de clientes e produtos<svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
-          <p>Refatoração de um sistema em Java para separar as regras de negócio do cadastro e da consulta de dados.</p><small>Java · NetBeans · Git</small>
+        <svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#java"/></svg>
+        <div>
+          <h3>Cadastro em Java <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
+          <p>No projeto do Senac, separei a validação dos cadastros de clientes e produtos da parte que salva os dados.</p>
+          <small>Java · NetBeans</small>
         </div>
       </a>
     </div>
+    <a class="textlink" href="https://github.com/felipeyx?tab=repositories">Outros projetos no GitHub <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></a>
   </section>
-  <section class="wrap block end" id="contato">
-    <div class="eyebrow">Contato</div>
-    <h2>Vamos conversar<span>?</span></h2>
-    <p>Tem uma oportunidade em TI ou um projeto em mente?</p>
-    <div class="email"><a href="mailto:felipe.campos@styzen.com.br">felipe.campos@styzen.com.br <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></a>
-      <button data-copy="felipe.campos@styzen.com.br" aria-label="Copiar e-mail" title="Copiar e-mail" hidden><svg class="icon copy" aria-hidden="true"><use href="assets/icons.svg#copy"/></svg></button>
+  <section id="experiencia" class="section">
+    <h2>Experiência</h2>
+    <details open>
+      <summary><span>Mai 2025 – hoje</span><strong>Técnico de suporte N2</strong><svg class="icon plus" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
+      <p>Faço atendimento presencial e remoto no setor público. Resolvo problemas de rede, acesso ao Microsoft 365 e permissões no Active Directory. Também escrevo guias para a equipe, como o passo a passo para conectar o celular ao Wi-Fi.</p>
+    </details>
+    <details>
+      <summary><span>Mai 2024 – Abr 2025</span><strong>Assistente de TI</strong><svg class="icon plus" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
+      <p>Preparava as máquinas para os usuários, configurava dispositivos no Intune e registrava no GLPI o que cada pessoa recebia. Foi quando comecei a trabalhar com suporte.</p>
+    </details>
+    <details>
+      <summary><span>Mai 2023 – Abr 2024</span><strong>Auxiliar administrativo</strong><svg class="icon plus" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
+      <p>Antes de ir para a TI, cuidava de documentos e mantinha os registros da equipe administrativa em dia.</p>
+    </details>
+  </section>
+  <section id="sobre" class="section about">
+    <div>
+      <h2>Sobre mim</h2>
+      <p>Saí do administrativo e comecei no suporte em 2024. Quando chega um chamado de “sem internet”, por exemplo, costumo repetir os mesmos testes de rede.</p>
+      <p>Foi assim que surgiu o <a href="https://github.com/felipeyx/style-tech-support">Style Tech Support</a>. Em vez de procurar um comando de cada vez, abro o menu e escolho o teste que preciso fazer.</p>
+      <p>Também fundei a <a href="https://www.styzen.com.br/">Styzen Tecnologia</a>, onde desenvolvo sites e sistemas. No <a href="https://www.instagram.com/felipex.dev/">@felipex.dev</a>, compartilho o que estou estudando.</p>
+    </div>
+    <div class="studies">
+      <h3>Formação</h3>
+      <p><strong>Redes de Computadores</strong>UNIASSELVI · 2024 – 2027</p>
+      <p><strong>Técnico em Desenvolvimento de Sistemas</strong>Senac · 2024 – 2026</p>
+      <a class="textlink" href="assets/Felipe-Campos.pdf" download>Currículo em PDF <svg class="icon download" aria-hidden="true"><use href="assets/icons.svg#download"/></svg></a>
     </div>
   </section>
 </main>
-<footer class="wrap"><a class="logo" href="#inicio" aria-label="Felipe.info, início"><img src="assets/fc.svg" width="47" height="32" alt="">felipe<span>.</span>info</a><a href="bio/">Cursos e links <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></a><div class="socials">
-        <a href="https://github.com/felipeyx" aria-label="GitHub"><img src="assets/github.svg" alt=""></a>
-        <a href="https://www.linkedin.com/in/felipepetronio/" aria-label="LinkedIn"><img src="assets/linkedin.svg" alt=""></a>
-        <a href="https://www.instagram.com/felipex.dev/" aria-label="Instagram"><svg class="icon instagram" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
-        <a href="mailto:felipe.campos@styzen.com.br" aria-label="E-mail"><svg class="icon mail" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg></a>
-      </div></footer>
+<footer class="wrap">
+  <div>
+    <p class="hand">Meu e-mail</p>
+    <div class="email">
+      <a href="mailto:felipe.campos@styzen.com.br">felipe.campos@styzen.com.br</a>
+      <button data-copy="felipe.campos@styzen.com.br" aria-label="Copiar e-mail" title="Copiar e-mail" hidden><svg class="icon copy" aria-hidden="true"><use href="assets/icons.svg#copy"/></svg></button>
+    </div>
+  </div>
+  <div class="socials">
+          <a href="https://github.com/felipeyx" aria-label="GitHub" title="GitHub"><img width="22" height="22" alt="" src="assets/github.svg"></a>
+          <a href="https://www.linkedin.com/in/felipepetronio/" aria-label="LinkedIn" title="LinkedIn"><img width="22" height="22" alt="" src="assets/linkedin.svg"></a>
+          <a href="https://www.instagram.com/felipex.dev/" aria-label="Instagram" title="Instagram"><svg class="icon instagram" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
+          <a href="mailto:felipe.campos@styzen.com.br" aria-label="E-mail" title="E-mail"><svg class="icon mail" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg></a>
+        </div>
+</footer>
 <div role="status" class="toast"></div>
 </body>
 </html>

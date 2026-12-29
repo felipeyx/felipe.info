@@ -18,4 +18,4 @@ Para publicar, sirva a raiz da branch `main` em uma hospedagem estática com HTT
 
 ## Créditos
 
-Fonte [Inter](https://rsms.me/inter/) em subconjunto latino, sob a licença SIL OFL em `assets/OFL.txt`. Ícones de tecnologias e redes sociais do [Devicon](https://devicon.dev/), licença MIT em `assets/devicon-license.txt`. As marcas pertencem aos respectivos proprietários.
+Fontes [Caveat](https://github.com/googlefonts/caveat) (licença em `assets/Caveat-OFL.txt`) e [Inter](https://rsms.me/inter/) em subconjunto latino, sob a licença SIL OFL em `assets/OFL.txt`. Ícones de tecnologias e redes sociais do [Devicon](https://devicon.dev/), licença MIT em `assets/devicon-license.txt`. As marcas pertencem aos respectivos proprietários.

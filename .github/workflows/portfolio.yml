@@ -33,7 +33,16 @@ jobs:
                 assert(await page.evaluate(() => [...document.images].every(i => i.naturalWidth)))
                 assert(await page.evaluate(() => document.querySelector('h1').offsetHeight < parseFloat(getComputedStyle(document.querySelector('h1')).fontSize)*1.5), 'Nome em duas linhas')
                 await page.screenshot({path:'portfolio-' + width + '.jpg',fullPage:true})
-                await page.click('.actions a')
+                const [cv] = await Promise.all([
+                  page.waitForEvent('download'), page.click('.actions a[download]')
+                ])
+                assert.equal(cv.suggestedFilename(), 'Felipe-Campos.pdf')
+                await page.click('.computer')
+                await page.locator('.computer img').evaluate(img => img.decode())
+                await page.click('.theme')
+                assert.equal(await page.getAttribute('.theme','aria-pressed'), 'true')
+                await page.screenshot({path:'tema-' + width + '.jpg'})
+                await page.click('.theme')
                 for (const [kind,count] of [['infra',2],['dev',2],['todos',4]]) {
                   await page.click('[data-filter=' + kind + ']')
                   assert.equal(await page.locator('.project:visible').count(),count)

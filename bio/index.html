@@ -3,73 +3,91 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cursos e links | Felipe Campos</title>
-  <meta name="description" content="Minha seleção de cursos de programação, infraestrutura e dados. Encontre também meus projetos, redes sociais e materiais de estudo.">
-  <meta name="theme-color" content="#060607">
-  <meta property="og:title" content="Cursos e links | Felipe Campos">
-  <meta property="og:description" content="Minha seleção de cursos de programação, infraestrutura e dados. Encontre também meus projetos, redes sociais e materiais de estudo.">
-  <meta property="og:image" content="https://felipe.info/assets/orbita.webp">
+  <title>Felipe Campos — Cursos e links</title>
+  <meta name="description" content="Os cursos que recomendo para quem acompanha o @felipex.dev. Veja as formações, materiais de estudo, vagas e meu portfólio.">
+  <meta property="og:title" content="Felipe Campos — Cursos e links">
+  <meta property="og:description" content="Os cursos que recomendo para quem acompanha o @felipex.dev. Veja as formações, materiais de estudo, vagas e meu portfólio.">
   <meta property="og:locale" content="pt_BR">
   <link rel="icon" href="../assets/fc.svg">
   <link rel="preload" as="font" href="../assets/inter.woff2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../style.css">
-  <noscript><style>@media(max-width:900px){header{position:static}.bar{flex-wrap:wrap;height:auto;padding:14px 0 6px}.menu{display:none}nav{display:flex;width:100%;order:1;gap:12px;justify-content:space-between}nav a{font-size:12px}}</style></noscript>
+  <script>
+    try { if (localStorage.getItem("tema") === "escuro") document.documentElement.dataset.dark = "" } catch {}
+  </script>
   <script defer src="../app.js"></script>
 </head>
 <body class="bio">
   <main class="links">
     <div class="tools">
-      <a href="../" aria-label="Visitar portfólio"><img src="../assets/fc.svg" alt="" width="41" height="32"></a>
+      <a class="brand" href="../" aria-label="Felipe.info, página inicial"><img alt="" width="32" height="32" src="../assets/fc.svg">felipe.info</a>
+      <button class="theme" title="Mudar tema" aria-label="Modo escuro" aria-pressed="false" hidden><svg class="icon moon" aria-hidden="true"><use href="../assets/icons.svg#moon"/></svg><svg class="icon sun" aria-hidden="true"><use href="../assets/icons.svg#sun"/></svg></button>
       <button id="share" title="Compartilhar página" aria-label="Compartilhar página" hidden><svg class="icon share" aria-hidden="true"><use href="../assets/icons.svg#share"/></svg></button>
     </div>
     <div class="profile">
-      <img src="../assets/orbita.webp" alt="" width="100" height="100">
-      <h1>Felipe Campos<span>.</span></h1>
-      <a class="handle" href="https://www.instagram.com/felipex.dev/">@felipex.dev</a>
-      <div class="socials">
-        <a href="https://github.com/felipeyx" aria-label="GitHub"><img src="../assets/github.svg" alt=""></a>
-        <a href="https://www.linkedin.com/in/felipepetronio/" aria-label="LinkedIn"><img src="../assets/linkedin.svg" alt=""></a>
-        <a href="https://www.instagram.com/felipex.dev/" aria-label="Instagram"><svg class="icon instagram" aria-hidden="true"><use href="../assets/icons.svg#instagram"/></svg></a>
-        <a href="mailto:felipe.campos@styzen.com.br" aria-label="E-mail"><svg class="icon mail" aria-hidden="true"><use href="../assets/icons.svg#mail"/></svg></a>
-      </div>
+      <button class="computer" type="button" aria-label="Trocar desenho na tela do computador" title="Clique na tela" disabled>
+        <img width="492" height="408" src="../assets/mesa.svg" fetchpriority="high" alt="Computador retrô com um gato laranja dormindo em cima do monitor">
+      </button>
+      <h1>Felipe Campos</h1>
+      <a href="https://www.instagram.com/felipex.dev/">@felipex.dev</a>
     </div>
-    <div class="eyebrow">Cursos que recomendo</div>
-    <article class="course featured">
-      <div class="course-icon"><svg class="icon code" aria-hidden="true"><use href="../assets/icons.svg#code"/></svg></div>
-      <div><h2>Pacote Full-Stack</h2><p>Aprenda front-end e back-end criando projetos web.</p>
-        <div class="buy"><a href="https://go.hotmart.com/Q107218372W" target="_blank" rel="sponsored noopener">Ver oferta <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
-        <a href="https://styzenhub.com.br/cursos/pacote-full-stack-hotmart">Detalhes</a></div>
+    <h2>Cursos que recomendo</h2>
+    <article class="course">
+      <svg class="pixel" aria-hidden="true"><use href="../assets/projetos.svg#lab"/></svg>
+      <div>
+        <h3>Formação Windows Server</h3>
+        <p>Pra quem quer trabalhar com suporte e aprender a configurar usuários, permissões, DNS e DHCP.</p>
+        <div class="buy">
+          <a class="offer" href="https://go.hotmart.com/A107218723A?dp=1" target="_blank" rel="sponsored noopener" aria-label="Ver oferta de Formação Windows Server">Ver oferta <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
+          <a href="https://styzenhub.com.br/cursos/formacao-windows-server-hotmart" aria-label="Sobre o curso Formação Windows Server">Sobre o curso</a>
+        </div>
       </div>
     </article>
-    <article class="course ">
-      <div class="course-icon"><svg class="icon server" aria-hidden="true"><use href="../assets/icons.svg#server"/></svg></div>
-      <div><h2>Formação Windows Server</h2><p>Configure redes, usuários e permissões com Active Directory, DNS, DHCP e GPOs.</p>
-        <div class="buy"><a href="https://go.hotmart.com/A107218723A?dp=1" target="_blank" rel="sponsored noopener">Ver oferta <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
-        <a href="https://styzenhub.com.br/cursos/formacao-windows-server-hotmart">Detalhes</a></div>
+    <article class="course">
+      <svg class="pixel" aria-hidden="true"><use href="../assets/projetos.svg#inventory"/></svg>
+      <div>
+        <h3>Pacote Full-Stack</h3>
+        <p>Pra criar um site e entender o que acontece no servidor quando alguém usa a página.</p>
+        <div class="buy">
+          <a class="offer" href="https://go.hotmart.com/Q107218372W" target="_blank" rel="sponsored noopener" aria-label="Ver oferta de Pacote Full-Stack">Ver oferta <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
+          <a href="https://styzenhub.com.br/cursos/pacote-full-stack-hotmart" aria-label="Sobre o curso Pacote Full-Stack">Sobre o curso</a>
+        </div>
       </div>
     </article>
-    <article class="course ">
-      <div class="course-icon"><svg class="icon data" aria-hidden="true"><use href="../assets/icons.svg#data"/></svg></div>
-      <div><h2>Engenharia de Dados</h2><p>Do SQL à criação de fluxos de dados com Python e ETL.</p>
-        <div class="buy"><a href="https://go.hotmart.com/S107217033F?dp=1" target="_blank" rel="sponsored noopener">Ver oferta <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
-        <a href="https://styzenhub.com.br/cursos/engenharia-de-dados-hotmart">Detalhes</a></div>
+    <article class="course">
+      <svg class="pixel" aria-hidden="true"><use href="../assets/projetos.svg#support"/></svg>
+      <div>
+        <h3>Engenharia de Dados</h3>
+        <p>Pra começar com SQL e usar Python pra organizar dados que vêm de fontes diferentes.</p>
+        <div class="buy">
+          <a class="offer" href="https://go.hotmart.com/S107217033F?dp=1" target="_blank" rel="sponsored noopener" aria-label="Ver oferta de Engenharia de Dados">Ver oferta <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
+          <a href="https://styzenhub.com.br/cursos/engenharia-de-dados-hotmart" aria-label="Sobre o curso Engenharia de Dados">Sobre o curso</a>
+        </div>
       </div>
     </article>
-    <article class="course ">
-      <div class="course-icon"><svg class="icon coffee" aria-hidden="true"><use href="../assets/icons.svg#coffee"/></svg></div>
-      <div><h2>Java Web Full-Stack</h2><p>Desenvolva aplicações web com Java, do servidor à interface.</p>
-        <div class="buy"><a href="https://go.hotmart.com/V107218478Y" target="_blank" rel="sponsored noopener">Ver oferta <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
-        <a href="https://styzenhub.com.br/cursos/java-web-full-stack-hotmart">Detalhes</a></div>
+    <article class="course">
+      <svg class="pixel" aria-hidden="true"><use href="../assets/projetos.svg#java"/></svg>
+      <div>
+        <h3>Java Web Full-Stack</h3>
+        <p>Pra quem quer desenvolver uma aplicação web usando Java no back-end.</p>
+        <div class="buy">
+          <a class="offer" href="https://go.hotmart.com/V107218478Y" target="_blank" rel="sponsored noopener" aria-label="Ver oferta de Java Web Full-Stack">Ver oferta <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
+          <a href="https://styzenhub.com.br/cursos/java-web-full-stack-hotmart" aria-label="Sobre o curso Java Web Full-Stack">Sobre o curso</a>
+        </div>
       </div>
     </article>
-    <a class="bio-link" href="https://styzenhub.com.br/cursos">Ver todos os cursos <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
-    <p class="disclosure">Os links de oferta levam à Hotmart. Posso receber uma comissão se você comprar por eles.</p>
-    <div class="eyebrow">Mais links</div>
-    <a class="bio-link" href="https://styzenhub.com.br/aprender">Materiais de estudo <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
-    <a class="bio-link" href="https://styzenhub.com.br/vagas">Vagas de tecnologia <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
-    <a class="bio-link" href="https://www.styzen.com.br/">Crie seu site com a Styzen <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
+    <a class="textlink" href="https://styzenhub.com.br/cursos">Todos os cursos no Styzen Hub <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
+    <p class="disclosure">Se você comprar por um dos links da Hotmart, posso receber uma comissão.</p>
+    <h2>Outros links</h2>
     <a class="bio-link" href="../">Meu portfólio e currículo <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
-    <div class="signature"><a class="logo" href="../" aria-label="Felipe.info, início"><img src="../assets/fc.svg" width="47" height="32" alt="">felipe<span>.</span>info</a></div>
+    <a class="bio-link" href="https://styzenhub.com.br/aprender">Materiais de estudo <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
+    <a class="bio-link" href="https://styzenhub.com.br/vagas">Vagas de TI <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
+    <a class="bio-link" href="https://www.styzen.com.br/">Precisa de um site? Conheça a Styzen <svg class="icon ne" aria-hidden="true"><use href="../assets/icons.svg#ne"/></svg></a>
+    <div class="socials">
+          <a href="https://github.com/felipeyx" aria-label="GitHub" title="GitHub"><img width="22" height="22" alt="" src="../assets/github.svg"></a>
+          <a href="https://www.linkedin.com/in/felipepetronio/" aria-label="LinkedIn" title="LinkedIn"><img width="22" height="22" alt="" src="../assets/linkedin.svg"></a>
+          <a href="https://www.instagram.com/felipex.dev/" aria-label="Instagram" title="Instagram"><svg class="icon instagram" aria-hidden="true"><use href="../assets/icons.svg#instagram"/></svg></a>
+          <a href="mailto:felipe.campos@styzen.com.br" aria-label="E-mail" title="E-mail"><svg class="icon mail" aria-hidden="true"><use href="../assets/icons.svg#mail"/></svg></a>
+        </div>
   </main>
   <div class="toast" role="status"></div>
 </body>

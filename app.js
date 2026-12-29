@@ -1,5 +1,6 @@
 const menu = document.querySelector('.menu')
 if (menu) {
+  menu.hidden = false
   const nav = document.getElementById('nav')
   const setMenu = open => {
     nav.classList.toggle('open', open)
@@ -24,10 +25,10 @@ if (menu) {
   const links = [...nav.querySelectorAll('a[href^="#"]')]
   const sections = [...document.querySelectorAll('main > section[id]')]
   const highlight = () => {
-    const current = sections.filter(section => section.getBoundingClientRect().top <= innerHeight * .35).pop()
     const bottom = scrollY + innerHeight >= document.documentElement.scrollHeight - 2
+    const current = bottom ? sections.at(-1) : sections.filter(section => section.getBoundingClientRect().top <= Math.max(105, innerHeight * .3)).pop()
     for (const link of links) {
-      if (!bottom && current && link.hash === '#' + current.id) link.setAttribute('aria-current', 'location')
+      if (current && link.hash === '#' + current.id) link.setAttribute('aria-current', 'location')
       else link.removeAttribute('aria-current')
     }
   }
@@ -82,3 +83,24 @@ if (share) {
     await copyText(url, 'Link copiado!')
   })
 }
+
+const theme = document.querySelector('.theme')
+const root = document.documentElement
+theme.hidden = false
+theme.setAttribute('aria-pressed', String(root.hasAttribute('data-dark')))
+theme.addEventListener('click', () => {
+  const dark = root.toggleAttribute('data-dark')
+  theme.setAttribute('aria-pressed', String(dark))
+  try { localStorage.setItem('tema', dark ? 'escuro' : 'claro') } catch {}
+})
+
+const computer = document.querySelector('.computer')
+const monitor = computer.querySelector('img')
+const source = monitor.getAttribute('src')
+const screens = ['', '#coracao', '#codigo']
+let index = 0
+computer.disabled = false
+computer.addEventListener('click', () => {
+  index = (index + 1) % screens.length
+  monitor.src = source + screens[index]
+})
