@@ -29,7 +29,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 header { position: sticky; top: 0; z-index: 8; background: #060607f2; border-bottom: 1px solid #ffffff13; backdrop-filter: blur(18px); }
 .bar, .logo, nav, nav a, .button, .meta, .actions, .city, .socials, .socials a, .status, .tech ul, .tech li, .section-head, .email, .email a, footer, .tools, .bio-link, .buy { display: flex; align-items: center; }
 .bar { height: var(--bar); justify-content: space-between; }
-.logo { font-size: 23px; letter-spacing: -.055em; font-weight: 720; line-height: 1; }
+.logo { font-size: 23px; letter-spacing: -.042em; font-weight: 720; line-height: 1; }
 .logo img { margin-right: 10px; }
 .logo span, h1 span, h2 span, .contact .ne, .story a, .story .hat { color: var(--orange); }
 nav { gap: clamp(20px,2.7vw,44px); }
@@ -54,7 +54,7 @@ nav .ne { width: 14px; color: var(--orange); }
 .scene::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg,var(--bg),transparent 19%),linear-gradient(180deg,var(--bg),transparent 11%); }
 .status { gap: 11px; font-size: 13px; color: #ceced3; font-weight: 510; letter-spacing: .005em; }
 .status span { width: 8px; height: 8px; border-radius: 50%; margin-left: 4px; background: #58df95; box-shadow: 0 0 0 5px #44cf7d17,0 0 15px #3fe99748; }
-h1 { letter-spacing: -.072em; font-weight: 730; line-height: 1.05; }
+h1 { letter-spacing: -.043em; font-weight: 730; line-height: 1.05; }
 .hero h1 { font-size: min(6.85vw,102px); margin: 21px 0 15px -.055em; }
 .hero h2 { font-size: clamp(20px,2.03vw,30px); letter-spacing: -.04em; line-height: 1.27; color: var(--orange); font-weight: 560; }
 .cursor { animation: blink 1.2s steps(1) infinite; }
@@ -81,7 +81,7 @@ h1 { letter-spacing: -.072em; font-weight: 730; line-height: 1.05; }
 .split { display: grid; grid-template-columns: 40% 1fr; gap: 6%; }
 .eyebrow { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; color: var(--orange); text-transform: uppercase; font-size: 12px; font-weight: 650; letter-spacing: .15em; }
 .eyebrow::before { content: ""; height: 1px; width: 32px; background: currentColor; }
-.block h2 { font-size: clamp(42px,4.7vw,74px); line-height: 1.08; letter-spacing: -.065em; font-weight: 660; }
+.block h2 { font-size: clamp(42px,4.7vw,74px); line-height: 1.08; letter-spacing: -.045em; font-weight: 660; }
 .block p, .education, .date { color: var(--muted); font-weight: 420; }
 .story p { font-size: clamp(16px,1.25vw,19px); line-height: 1.8; }
 .story p+p { margin-top: 19px; }
@@ -167,7 +167,7 @@ footer { min-height: 130px; justify-content: space-between; gap: 25px; }
 @media(max-width:1050px) {
   .wrap { width: 89%; }
   .tech li { gap: 6px; }
-  .hero p { max-width: 45vw; }
+  .hero p { max-width: 42vw; }
   .scene img { left: 44%; object-position: 37% 40%; }
   .hero { min-height: clamp(560px,70vw,650px); }
 }
@@ -183,7 +183,8 @@ footer { min-height: 130px; justify-content: space-between; gap: 25px; }
   nav a { font-size: 17px; }
   nav a[aria-current] { color: var(--orange); }
   nav a::after { display: none; }
-  .tech ul { justify-content: center; padding-block: 25px; column-gap: 35px; }
+  .tech ul { padding-block: 25px; gap: 10px; min-height: 90px; }
+  .tech li { font-size: 1.78vw; }
   .actions { gap: 10px; }
   .button { font-size: 14px; padding-inline: 18px; min-height: 48px; gap: 10px; }
   .meta { gap: 16px; }
@@ -210,8 +211,10 @@ footer { min-height: 130px; justify-content: space-between; gap: 25px; }
   .status, .actions, .meta { justify-content: center; }
   .status { font-size: 12px; }
   .actions, .meta { margin-top: 24px; }
-  .tech ul { gap: 19px 24px; padding-block: 29px; }
-  .tech li { font-size: 15px; }
+  .tech ul { display: grid; grid-template-columns: repeat(12,1fr); gap: 17px 0; padding-block: 26px; max-width: 490px; }
+  .tech li { grid-column: span 3; justify-content: center; gap: 5px; font-size: min(3.52vw,17px); }
+  .tech li:nth-child(4) { order: 1; grid-column: span 4; }
+  .tech li:nth-child(5), .tech li:nth-child(6) { order: 1; grid-column: span 4; }
   .split { display: block; }
   .split br { display: none; }
   .story { margin-top: 26px; }
