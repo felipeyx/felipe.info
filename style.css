@@ -201,3 +201,33 @@ footer .hand { font-size: 27px; }
   html { scroll-behavior: auto; }
   *,*::before,*::after { animation: none !important; transition: none !important; }
 }
+
+/* Trajetória profissional */
+summary strong small {
+  display: block;
+  color: var(--muted);
+  font: 490 15px/1.5 Inter, sans-serif;
+  letter-spacing: -.015em;
+  margin-top: 3px;
+}
+summary:hover strong, details[open] summary strong small { color: var(--accent); }
+summary span { position: relative; padding-left: 22px; }
+summary span::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: calc(50% - 5px);
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--muted);
+  box-sizing: border-box;
+  border-radius: 50%;
+}
+details[open] summary span::before { background: var(--accent); border-color: var(--accent); }
+@media (max-width: 720px) {
+  summary strong { font-size: 18px; }
+  summary strong small { font-size: 14px; }
+  #experiencia .section-head { flex-direction: row; flex-wrap: wrap; align-items: center; }
+  #experiencia .textlink { font-size: 14px; }
+  details p { margin: 0 0 22px; font-size: 15px; }
+}
