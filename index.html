@@ -38,17 +38,18 @@
     <div class="intro">
       <p class="hand">Oi, eu sou o</p>
       <h1 id="nome">Felipe <span>Campos<svg viewBox="0 0 320 23" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16Q148 -3 315 11Q206 8 120 18"/></svg></span></h1>
-      <p class="lead">Moro em Cuiabá e trabalho com <strong>suporte de TI N2</strong> na Hepta, atendendo as equipes do MAPA. Também estudo redes e desenvolvo sites pela <a href="https://www.styzen.com.br/">Styzen</a>.</p>
+      <p class="lead">Trabalho com <strong>suporte N2 e redes</strong> na Hepta, em Cuiabá. Atendo as equipes do MAPA e, nas horas vagas, crio sites pela <a href="https://www.styzen.com.br/">Styzen</a>.</p>
       <div class="actions">
         <a class="download" href="assets/Felipe-Campos.pdf" download><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"/></svg> Baixar currículo</a>
-        <div class="socials">
+        <a class="try" href="#projetos">Testar projetos ↓</a>
+      </div>
+      <div class="quick"><div class="socials">
           <a href="https://github.com/felipeyx" aria-label="GitHub" title="GitHub"><img width="22" height="22" alt="" src="assets/github.svg"></a>
           <a href="https://www.linkedin.com/in/felipepetronio/" aria-label="LinkedIn" title="LinkedIn"><img width="22" height="22" alt="" src="assets/linkedin.svg"></a>
           <a href="https://www.instagram.com/felipex.dev/" aria-label="Instagram" title="Instagram"><svg class="icon instagram" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
           <a href="mailto:felipe.campos@styzen.com.br" aria-label="E-mail" title="E-mail"><svg class="icon mail" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg></a>
         </div>
-      </div>
-      <button class="launch" hidden>Abrir terminal <kbd>Ctrl K</kbd></button>
+      <button class="launch" hidden>Terminal <kbd>Ctrl K</kbd></button></div>
     </div>
     <button class="computer" type="button" aria-label="Trocar desenho na tela do computador" title="Clique na tela" disabled>
         <img width="492" height="408" src="assets/mesa.svg" fetchpriority="high" alt="Computador retrô com um gato laranja dormindo em cima do monitor">
@@ -63,38 +64,23 @@
         <button data-filter="dev" aria-pressed="false">Desenvolvimento</button>
       </div>
     </div>
+    <p class="guide">Abra um projeto e experimente a demonstração com dados de exemplo.</p>
     <div class="projects">
-      <a class="project" data-kind="infra" href="projetos/suporte/">
-        <svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#support"/></svg>
-        <div>
-          <h3>Style Tech Support <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
-          <p>Juntei os comandos que uso no suporte em um menu do Windows. Dá pra testar a rede e reiniciar a fila de impressão por ali.</p>
-          <small>Batch · Windows</small>
-        </div>
+      <a class="project suporte" data-kind="infra" href="projetos/suporte/">
+        <div class="scene" aria-hidden="true"><div class="window"><div class="caption">rede.bat</div><div class="view"><b>C:&#92;Suporte&gt; ipconfig</b><br>IPv4 . . . . . 192.0.2.12<br>Gateway . . . 192.0.2.1<br><b>&gt; _</b></div></div><svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#support"/></svg></div>
+        <h3>Style Tech Support <span aria-hidden="true">→</span></h3><p>Reuni os testes de rede e as ferramentas de impressão que uso no Windows.</p><small>Batch · Windows</small>
       </a>
-      <a class="project" data-kind="infra" href="projetos/monitoramento/">
-        <svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#lab"/></svg>
-        <div>
-          <h3>Style Lab Monitoring <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
-          <p>Montei um laboratório na Oracle Cloud. No Grafana, acompanho quanto de CPU, memória e rede cada contêiner usa.</p>
-          <small>Docker · Prometheus · Grafana</small>
-        </div>
+      <a class="project monitoramento" data-kind="infra" href="projetos/monitoramento/">
+        <div class="scene" aria-hidden="true"><div class="window"><div class="caption">grafana / cpu</div><div class="view"><b>CPU &nbsp; 37%</b><svg viewBox="0 0 290 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 16H290M0 32H290M0 48H290" stroke="currentColor" opacity=".18"/><polyline fill="none" stroke="currentColor" stroke-width="3" points="0,53 20,42 40,48 60,30 80,40 100,35 120,44 140,11 160,28 180,22 200,36 220,30 240,40 260,34 290,26"/></svg></div></div><svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#lab"/></svg></div>
+        <h3>Style Lab Monitoring <span aria-hidden="true">→</span></h3><p>Comparei o consumo da máquina virtual e dos contêineres na Oracle Cloud.</p><small>Docker · Prometheus · Grafana</small>
       </a>
-      <a class="project" data-kind="dev" href="projetos/inventario/">
-        <svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#inventory"/></svg>
-        <div>
-          <h3>Styzen Inventory <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
-          <p>Fiz um protótipo pra cadastrar computadores, monitores e periféricos e encontrar cada item no inventário.</p>
-          <small>HTML · CSS · JavaScript</small>
-        </div>
+      <a class="project inventario" data-kind="dev" href="projetos/inventario/">
+        <div class="scene" aria-hidden="true"><div class="window"><div class="caption">ativos</div><div class="view"><span>EQ-001 <b>Notebook</b></span><span>EQ-002 <b>Monitor</b></span><span>EQ-003 <b>Teclado</b></span></div></div><svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#inventory"/></svg></div>
+        <h3>Styzen Inventory <span aria-hidden="true">→</span></h3><p>Criei uma interface para cadastrar e encontrar equipamentos por nome ou patrimônio.</p><small>HTML · CSS · JavaScript</small>
       </a>
-      <a class="project" data-kind="dev" href="projetos/java/">
-        <svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#java"/></svg>
-        <div>
-          <h3>Cadastro em Java <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></h3>
-          <p>No projeto do Senac, separei a validação dos cadastros de clientes e produtos da parte que salva os dados.</p>
-          <small>Java · NetBeans</small>
-        </div>
+      <a class="project java" data-kind="dev" href="projetos/java/">
+        <div class="scene" aria-hidden="true"><div class="window"><div class="caption">Produto.java</div><div class="view"><b>if</b> (preco &lt;= 0) {<br>&nbsp; <b>throw new</b> Exception(<br>&nbsp;&nbsp; "Preço inválido");<br>}</div></div><svg class="pixel" aria-hidden="true"><use href="assets/projetos.svg#java"/></svg></div>
+        <h3>Cadastro em Java <span aria-hidden="true">→</span></h3><p>Separei as regras de cadastro da parte que salva os dados no projeto do Senac.</p><small>Java · NetBeans</small>
       </a>
     </div>
     <a class="textlink" href="https://github.com/felipeyx?tab=repositories">Outros projetos no GitHub <svg class="icon ne" aria-hidden="true"><use href="assets/icons.svg#ne"/></svg></a>

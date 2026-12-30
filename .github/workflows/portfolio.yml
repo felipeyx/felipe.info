@@ -67,7 +67,21 @@ jobs:
                 await page.emulateMedia({reducedMotion:'no-preference'})
                 for(const slug of ['suporte','inventario','java','monitoramento']) {
                 await page.click('.project[href="projetos/'+slug+'/"]')
-                await page.waitForSelector('.story')
+                await page.waitForSelector('.demo')
+                if(slug==='suporte'||slug==='monitoramento'){
+                  await page.click('.choices button:last-child')
+                  assert((await page.textContent('.demo output')).includes(slug==='suporte'?'nslookup':'Mbps'))
+                } else if(slug==='inventario'){
+                  await page.fill('.demo input','monitor')
+                  assert.equal(await page.locator('.demo li').count(),2)
+                } else {
+                  await page.click('.demo button')
+                  assert((await page.textContent('.demo output')).includes('inválido'))
+                  await page.fill('.demo input','12,50')
+                  await page.click('.demo button')
+                  assert((await page.textContent('.demo output')).includes('12,50'))
+                }
+                if(width===390) await page.screenshot({path:slug+'.jpg',fullPage:true})
                 assert(await checkWidth())
                 await page.click('.story > a')
                 await page.waitForSelector('.hero')
